@@ -1,0 +1,539 @@
+{
+ "jurisdiction_rates": {
+  "P1_records": 729346,
+  "P1_states_included": 51,
+  "max_abs_rank_change_other_states_F_to_S1": 1,
+  "median_abs_rank_change_all": 1.0,
+  "NJ": {
+   "STFIPS": 34,
+   "n": 76714,
+   "known": 28026,
+   "allnone": 26352,
+   "F_k": 1918,
+   "F_n": 28026,
+   "S1_k": 28270,
+   "S1_n": 54378,
+   "A_k": 28270,
+   "A_n": 76714,
+   "Sall_k": 28270,
+   "Sall_n": 54378,
+   "F_rate": 0.0684,
+   "F_lo": 0.0655,
+   "F_hi": 0.0715,
+   "F_rank": 49,
+   "S1_rate": 0.5199,
+   "S1_lo": 0.5157,
+   "S1_hi": 0.5241,
+   "S1_rank": 18,
+   "A_rate": 0.3685,
+   "A_lo": 0.3651,
+   "A_hi": 0.3719,
+   "A_rank": 19,
+   "Sall_rate": 0.5199,
+   "Sall_lo": 0.5157,
+   "Sall_hi": 0.5241,
+   "Sall_rank": 20
+  },
+  "MA": {
+   "STFIPS": 25,
+   "n": 63165,
+   "known": 23557,
+   "allnone": 26609,
+   "F_k": 17240,
+   "F_n": 23557,
+   "S1_k": 43849,
+   "S1_n": 50166,
+   "A_k": 43849,
+   "A_n": 63165,
+   "Sall_k": 43849,
+   "Sall_n": 50166,
+   "F_rate": 0.7318,
+   "F_lo": 0.7261,
+   "F_hi": 0.7375,
+   "F_rank": 6,
+   "S1_rate": 0.8741,
+   "S1_lo": 0.8711,
+   "S1_hi": 0.877,
+   "S1_rank": 2,
+   "A_rate": 0.6942,
+   "A_lo": 0.6906,
+   "A_hi": 0.6978,
+   "A_rank": 3,
+   "Sall_rate": 0.8741,
+   "Sall_lo": 0.8711,
+   "Sall_hi": 0.877,
+   "Sall_rank": 2
+  }
+ },
+ "all_none_records": {
+  "P1_allnone_total": 64821,
+  "P1_allnone_share_of_records": 0.0889,
+  "MA_NJ_share_of_allnone": 0.817,
+  "MA_allnone": 26609,
+  "NJ_allnone": 26352,
+  "jurisdictions_with_any_allnone": 44,
+  "P1_unknown_total": 212236,
+  "P1_unknown_share": 0.291
+ },
+ "ma_simple_implied_composition": {
+  "P1_all_living": {
+   "implied_composition": {
+    "D": -0.0412,
+    "R": 0.0289,
+    "N": 1.0123
+   },
+   "N_share_95ci": [
+    1.0052,
+    1.0188
+   ],
+   "allnone_weights_2021_2024": {
+    "cocaine": 3946,
+    "heroin": 14705,
+    "methamphetamine": 505,
+    "other_opioid": 7362
+   }
+  },
+  "homeless_housing_known": {
+   "implied_composition": {
+    "D": -0.0227,
+    "R": 0.0112,
+    "N": 1.0116
+   },
+   "N_share_95ci": [
+    0.9968,
+    1.0256
+   ],
+   "allnone_weights_2021_2024": {
+    "cocaine": 1287,
+    "heroin": 3288,
+    "methamphetamine": 170,
+    "other_opioid": 1598
+   }
+  }
+ },
+ "nj_ma_record_profile": {
+  "NJ_allnone": {
+   "n": 26352,
+   "reason": {
+    "completed": 0.7158,
+    "dropped_out": 0.1624,
+    "other": 0.0667,
+    "terminated": 0.0316,
+    "transferred": 0.014,
+    "incarcerated": 0.0095
+   },
+   "service_d": {
+    "op": 0.3394,
+    "op_intensive": 0.2881,
+    "res_long": 0.2869,
+    "res_short": 0.0777,
+    "detox_res": 0.0053,
+    "detox_amb": 0.0025,
+    "rehab_hosp": 0.0
+   }
+  },
+  "NJ_known": {
+   "n": 28026,
+   "reason": {
+    "dropped_out": 0.5451,
+    "other": 0.2097,
+    "completed": 0.1375,
+    "terminated": 0.0516,
+    "transferred": 0.0349,
+    "incarcerated": 0.0213
+   },
+   "service_d": {
+    "op": 0.7218,
+    "op_intensive": 0.2478,
+    "res_long": 0.021,
+    "res_short": 0.0047,
+    "detox_amb": 0.0022,
+    "detox_res": 0.0022,
+    "detox_hosp": 0.0002,
+    "rehab_hosp": 0.0
+   }
+  },
+  "MA_allnone": {
+   "n": 26609,
+   "reason": {
+    "dropped_out": 0.3749,
+    "completed": 0.3608,
+    "transferred": 0.1303,
+    "terminated": 0.0622,
+    "other": 0.0482,
+    "incarcerated": 0.0237
+   },
+   "service_d": {
+    "op": 0.5833,
+    "res_long": 0.2379,
+    "detox_res": 0.1295,
+    "res_short": 0.049,
+    "detox_amb": 0.0003
+   }
+  },
+  "MA_known": {
+   "n": 23557,
+   "reason": {
+    "dropped_out": 0.4126,
+    "completed": 0.3311,
+    "transferred": 0.1003,
+    "terminated": 0.087,
+    "other": 0.0514,
+    "incarcerated": 0.0177
+   },
+   "service_d": {
+    "op": 0.548,
+    "res_long": 0.3421,
+    "res_short": 0.0765,
+    "detox_res": 0.0314,
+    "detox_amb": 0.002
+   }
+  }
+ },
+ "coding_audit": {
+  "2018": {
+   "records": 1666366,
+   "allnone": 84985,
+   "SUB1_D_none": 85377,
+   "FREQ1_D_values_when_none": {
+    "-9": 85377
+   },
+   "SUB2_D_none": 798418,
+   "FREQ2_D_values_when_none": {
+    "-9": 795674,
+    "2": 1591,
+    "3": 1153
+   },
+   "SUB3_D_none": 1286539,
+   "FREQ3_D_values_when_none": {
+    "-9": 1274830,
+    "1": 6731,
+    "3": 2494,
+    "2": 2484
+   },
+   "SUB1_D_missing": 182828,
+   "allnone_by_state_top": {
+    "NJ": 45248,
+    "AZ": 8661,
+    "CA": 7819,
+    "KS": 4643,
+    "OH": 3366,
+    "FL": 2591,
+    "NC": 2278,
+    "IL": 2049
+   }
+  },
+  "2019": {
+   "records": 1722503,
+   "allnone": 96993,
+   "SUB1_D_none": 102061,
+   "FREQ1_D_values_when_none": {
+    "-9": 102061
+   },
+   "SUB2_D_none": 813505,
+   "FREQ2_D_values_when_none": {
+    "-9": 810958,
+    "2": 1524,
+    "3": 1023
+   },
+   "SUB3_D_none": 1316613,
+   "FREQ3_D_values_when_none": {
+    "-9": 1305628,
+    "1": 5712,
+    "2": 2752,
+    "3": 2521
+   },
+   "SUB1_D_missing": 217220,
+   "allnone_by_state_top": {
+    "NJ": 53921,
+    "CA": 12566,
+    "NC": 6642,
+    "FL": 6379,
+    "AZ": 2877,
+    "OH": 2524,
+    "CT": 1938,
+    "IL": 1934
+   }
+  },
+  "2020": {
+   "records": 1391393,
+   "allnone": 99730,
+   "SUB1_D_none": 108771,
+   "FREQ1_D_values_when_none": {
+    "-9": 108771
+   },
+   "SUB2_D_none": 679245,
+   "FREQ2_D_values_when_none": {
+    "-9": 678230,
+    "2": 733,
+    "3": 282
+   },
+   "SUB3_D_none": 1028024,
+   "FREQ3_D_values_when_none": {
+    "-9": 1017139,
+    "1": 5703,
+    "3": 2637,
+    "2": 2545
+   },
+   "SUB1_D_missing": 167655,
+   "allnone_by_state_top": {
+    "NJ": 46737,
+    "AZ": 18477,
+    "CA": 9722,
+    "NC": 7448,
+    "FL": 3936,
+    "KS": 2843,
+    "CT": 2349,
+    "IL": 1333
+   }
+  },
+  "2021": {
+   "records": 1351748,
+   "allnone": 151879,
+   "SUB1_D_none": 153105,
+   "FREQ1_D_values_when_none": {
+    "-9.0": 153105
+   },
+   "SUB2_D_none": 690801,
+   "FREQ2_D_values_when_none": {
+    "-9.0": 687825,
+    "2.0": 2052,
+    "3.0": 924
+   },
+   "SUB3_D_none": 962280,
+   "FREQ3_D_values_when_none": {
+    "-9.0": 949690,
+    "1.0": 5528,
+    "2.0": 3603,
+    "3.0": 3459
+   },
+   "SUB1_D_missing": 163940,
+   "allnone_by_state_top": {
+    "NJ": 50552,
+    "MA": 39357,
+    "AZ": 34991,
+    "CA": 9710,
+    "NC": 5439,
+    "CT": 2643,
+    "FL": 2300,
+    "KS": 1110
+   }
+  },
+  "2022": {
+   "records": 1394138,
+   "allnone": 156176,
+   "SUB1_D_none": 157310,
+   "FREQ1_D_values_when_none": {
+    "-9": 157310
+   },
+   "SUB2_D_none": 730618,
+   "FREQ2_D_values_when_none": {
+    "-9": 728458,
+    "2": 1592,
+    "3": 568
+   },
+   "SUB3_D_none": 1018976,
+   "FREQ3_D_values_when_none": {
+    "-9": 1007817,
+    "1": 5429,
+    "2": 3111,
+    "3": 2619
+   },
+   "SUB1_D_missing": 168064,
+   "allnone_by_state_top": {
+    "AZ": 49970,
+    "NJ": 49501,
+    "MA": 38764,
+    "NC": 5490,
+    "CT": 3067,
+    "FL": 1542,
+    "CA": 1392,
+    "SC": 1216
+   }
+  },
+  "2023": {
+   "records": 1474025,
+   "allnone": 167074,
+   "SUB1_D_none": 168710,
+   "FREQ1_D_values_when_none": {
+    "-9": 168710
+   },
+   "SUB2_D_none": 795468,
+   "FREQ2_D_values_when_none": {
+    "-9": 793193,
+    "2": 1812,
+    "3": 463
+   },
+   "SUB3_D_none": 1068578,
+   "FREQ3_D_values_when_none": {
+    "-9": 1056095,
+    "1": 5986,
+    "2": 3356,
+    "3": 3141
+   },
+   "SUB1_D_missing": 189700,
+   "allnone_by_state_top": {
+    "AZ": 59030,
+    "NJ": 48259,
+    "MA": 36895,
+    "NC": 8363,
+    "FL": 2949,
+    "CT": 2423,
+    "CA": 2230,
+    "IL": 1555
+   }
+  },
+  "2024": {
+   "records": 1284867,
+   "allnone": 160267,
+   "SUB1_D_none": 160431,
+   "FREQ1_D_values_when_none": {
+    "-9": 160431
+   },
+   "SUB2_D_none": 691242,
+   "FREQ2_D_values_when_none": {
+    "-9": 688639,
+    "2": 2240,
+    "3": 363
+   },
+   "SUB3_D_none": 916466,
+   "FREQ3_D_values_when_none": {
+    "-9": 907718,
+    "1": 5232,
+    "3": 1831,
+    "2": 1685
+   },
+   "SUB1_D_missing": 173505,
+   "allnone_by_state_top": {
+    "AZ": 58512,
+    "NJ": 48324,
+    "MA": 40086,
+    "CT": 3320,
+    "FL": 2514,
+    "IL": 1383,
+    "CA": 1179,
+    "OK": 662
+   }
+  }
+ },
+ "sources": {
+  "2015": {
+   "file": "tedsd_2015_puf.csv",
+   "sha256_16": "ea73b954b8e1066b",
+   "rows": 1420316
+  },
+  "2016": {
+   "file": "tedsd_2016_puf.csv",
+   "sha256_16": "992f8d465555c74c",
+   "rows": 1458045
+  },
+  "2017": {
+   "file": "tedsd_puf_2017.csv",
+   "sha256_16": "51844f0f769e22e9",
+   "rows": 1661207
+  },
+  "2018": {
+   "file": "tedsd_puf_2018.csv",
+   "sha256_16": "0b6f96079070db8a",
+   "rows": 1666366
+  },
+  "2019": {
+   "file": "tedsd_puf_2019.csv",
+   "sha256_16": "cc2641223b6cf63d",
+   "rows": 1722503
+  },
+  "2020": {
+   "file": "tedsd_puf_2020.csv",
+   "sha256_16": "0f265b7198ba14ca",
+   "rows": 1391393
+  },
+  "2021": {
+   "file": "tedsd_puf_2021_Stata.dta",
+   "sha256_16": "6ee63dd71d73d073",
+   "rows": 1351748
+  },
+  "2022": {
+   "file": "tedsd_puf_2022.csv",
+   "sha256_16": "c254c53fb9ae6fbd",
+   "rows": 1394138
+  },
+  "2023": {
+   "file": "tedsd_puf_2023.csv",
+   "sha256_16": "8073f862775c60e5",
+   "rows": 1474025
+  },
+  "2024": {
+   "file": "tedsd_puf_2024.csv",
+   "sha256_16": "5a3de7d547c64c50",
+   "rows": 1284867
+  }
+ },
+ "completed_treatment": {
+  "NJ": {
+   "completed": 201164,
+   "freq1d_missing": 188937,
+   "missing_share": 0.9392,
+   "allnone_share_of_missing": 0.9521
+  },
+  "US": {
+   "completed": 3354858,
+   "freq1d_missing": 943507,
+   "missing_share": 0.2812,
+   "allnone_share_of_missing": 0.2584
+  }
+ },
+ "broader_populations": {
+  "any_primary_any_stay": {
+   "records": 6304355,
+   "allnone": 481009,
+   "MA_NJ_share_of_allnone": 0.8438,
+   "states": 52,
+   "NJ": {
+    "F_rate": 0.1067,
+    "F_rank": 39,
+    "S1_rate": 0.8076,
+    "S1_rank": 2,
+    "A_rate": 0.6446,
+    "A_rank": 2,
+    "known": 70171,
+    "allnone": 255595
+   },
+   "MA": {
+    "F_rate": 0.8676,
+    "F_rank": 1,
+    "S1_rate": 0.926,
+    "S1_rank": 1,
+    "A_rate": 0.8628,
+    "A_rank": 1,
+    "known": 190134,
+    "allnone": 150268
+   }
+  },
+  "four_drugs_daily_any_stay": {
+   "records": 2216908,
+   "allnone": 208118,
+   "MA_NJ_share_of_allnone": 0.893,
+   "states": 52,
+   "NJ": {
+    "F_rate": 0.079,
+    "F_rank": 42,
+    "S1_rate": 0.7671,
+    "S1_rank": 2,
+    "A_rate": 0.6188,
+    "A_rank": 2,
+    "known": 37304,
+    "allnone": 110216
+   },
+   "MA": {
+    "F_rate": 0.8771,
+    "F_rank": 1,
+    "S1_rate": 0.9276,
+    "S1_rank": 1,
+    "A_rate": 0.8446,
+    "A_rank": 1,
+    "known": 108486,
+    "allnone": 75623
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+work/
+data/teds_d/*
+!data/teds_d/.gitkeep
+data/nj_block_grant/*
+!data/nj_block_grant/.gitkeep
+__pycache__/
+.DS_Store

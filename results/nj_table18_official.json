@@ -1,0 +1,224 @@
+{
+ "FY2026": {
+  "Short-term Residential(SR)": {
+   "CY": "2024",
+   "A_abstinent_T1_T2": [
+    3392,
+    8307
+   ],
+   "A_denominator": [
+    8367,
+    8367
+   ],
+   "B_abstinent_T2_among_users": [
+    4921
+   ],
+   "B_users_T1": 4975,
+   "linked": 11318,
+   "after_exclusions": null,
+   "eligible_nonmissing": 8367
+  },
+  "Long-term Residential(LR)": {
+   "CY": "2024",
+   "A_abstinent_T1_T2": [
+    2583,
+    4751
+   ],
+   "A_denominator": [
+    4849,
+    4849
+   ],
+   "B_abstinent_T2_among_users": [
+    2214
+   ],
+   "B_users_T1": 2266,
+   "linked": 7189,
+   "after_exclusions": null,
+   "eligible_nonmissing": 4849
+  },
+  "Outpatient (OP)": {
+   "CY": "2024",
+   "A_abstinent_T1_T2": [
+    7234,
+    8922
+   ],
+   "A_denominator": [
+    10556,
+    10556
+   ],
+   "B_abstinent_T2_among_users": [
+    2216
+   ],
+   "B_users_T1": 3322,
+   "linked": 23441,
+   "after_exclusions": null,
+   "eligible_nonmissing": 10556
+  },
+  "Intensive Outpatient (IO)": {
+   "CY": "2024",
+   "A_abstinent_T1_T2": [
+    5448,
+    7877
+   ],
+   "A_denominator": [
+    9652,
+    9652
+   ],
+   "B_abstinent_T2_among_users": [
+    2835
+   ],
+   "B_users_T1": 4204,
+   "linked": 18904,
+   "after_exclusions": null,
+   "eligible_nonmissing": 9652
+  }
+ },
+ "FY2025": {
+  "Short-term Residential(SR)": {
+   "CY": "2023",
+   "A_abstinent_T1_T2": [
+    3123,
+    8207
+   ],
+   "A_denominator": [
+    8268,
+    8268
+   ],
+   "B_abstinent_T2_among_users": [
+    5086
+   ],
+   "B_users_T1": 5145,
+   "linked": 10446,
+   "after_exclusions": 8497,
+   "eligible_nonmissing": 8268
+  },
+  "Long-term Residential(LR)": {
+   "CY": "2023",
+   "A_abstinent_T1_T2": [
+    2635,
+    4709
+   ],
+   "A_denominator": [
+    4850,
+    4850
+   ],
+   "B_abstinent_T2_among_users": [
+    2126
+   ],
+   "B_users_T1": 2215,
+   "linked": 7005,
+   "after_exclusions": 5470,
+   "eligible_nonmissing": 4850
+  },
+  "Outpatient (OP)": {
+   "CY": "2023",
+   "A_abstinent_T1_T2": [
+    7038,
+    8662
+   ],
+   "A_denominator": [
+    10608,
+    10608
+   ],
+   "B_abstinent_T2_among_users": [
+    2208
+   ],
+   "B_users_T1": 3570,
+   "linked": 25737,
+   "after_exclusions": 14666,
+   "eligible_nonmissing": 10608
+  },
+  "Intensive Outpatient (IO)": {
+   "CY": "2023",
+   "A_abstinent_T1_T2": [
+    5443,
+    7713
+   ],
+   "A_denominator": [
+    9932,
+    9932
+   ],
+   "B_abstinent_T2_among_users": [
+    2766
+   ],
+   "B_users_T1": 4489,
+   "linked": 19804,
+   "after_exclusions": 14800,
+   "eligible_nonmissing": 9932
+  }
+ },
+ "FY2024": {
+  "Short-term Residential(SR)": {
+   "CY": "2022",
+   "A_abstinent_T1_T2": [
+    2459,
+    6940
+   ],
+   "A_denominator": [
+    6964,
+    6964
+   ],
+   "B_abstinent_T2_among_users": [
+    4484
+   ],
+   "B_users_T1": 4505,
+   "linked": 8654,
+   "after_exclusions": 7201,
+   "eligible_nonmissing": 6964
+  },
+  "Long-term Residential(LR)": {
+   "CY": "2022",
+   "A_abstinent_T1_T2": [
+    2955,
+    5436
+   ],
+   "A_denominator": [
+    5590,
+    5590
+   ],
+   "B_abstinent_T2_among_users": [
+    2532
+   ],
+   "B_users_T1": 2635,
+   "linked": 7549,
+   "after_exclusions": 6116,
+   "eligible_nonmissing": 5590
+  },
+  "Outpatient (OP)": {
+   "CY": "2022",
+   "A_abstinent_T1_T2": [
+    6613,
+    8114
+   ],
+   "A_denominator": [
+    10003,
+    10003
+   ],
+   "B_abstinent_T2_among_users": [
+    2170
+   ],
+   "B_users_T1": 3390,
+   "linked": 24258,
+   "after_exclusions": 13934,
+   "eligible_nonmissing": 10003
+  },
+  "Intensive Outpatient (IO)": {
+   "CY": "2022",
+   "A_abstinent_T1_T2": [
+    4499,
+    6054
+   ],
+   "A_denominator": [
+    8167,
+    8167
+   ],
+   "B_abstinent_T2_among_users": [
+    2087
+   ],
+   "B_users_T1": 3668,
+   "linked": 17712,
+   "after_exclusions": 12975,
+   "eligible_nonmissing": 8167
+  }
+ }
+}

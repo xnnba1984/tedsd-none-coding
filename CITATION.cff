@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article and this archive."
+type: software
+title: "Coding of no drug use at discharge: code and aggregate results"
+version: 1.0.0
+date-released: 2026-11-30
+doi: 10.5281/zenodo.24667926
+license: MIT
+repository-code: "https://github.com/xnnba1984/tedsd-none-coding"
+authors:
+  - family-names: Wang
+    given-names: Lin
+    affiliation: "Department of Statistics, Purdue University"
+  - family-names: Brown
+    given-names: Jennifer L.
+    affiliation: "Department of Psychological Sciences, Purdue University"
+  - family-names: Sun
+    given-names: Dayu
+    affiliation: "Department of Biostatistics and Health Data Science, Indiana University School of Medicine"
+  - family-names: Xi
+    given-names: Nan Miles
+    affiliation: "Eli Lilly and Company"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Coding of No Drug Use at Discharge From Substance Use Treatment in Public-Use Data and Federal Performance Tables"
+  journal: medRxiv
+  year: 2026
+  doi: 10.64898/2026.11.25.26368966
+  authors:
+    - family-names: Wang
+      given-names: Lin
+    - family-names: Brown
+      given-names: Jennifer L.
+    - family-names: Sun
+      given-names: Dayu
+    - family-names: Xi
+      given-names: Nan Miles
