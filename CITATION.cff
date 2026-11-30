@@ -10,16 +10,12 @@ repository-code: "https://github.com/xnnba1984/tedsd-none-coding"
 authors:
   - family-names: Wang
     given-names: Lin
-    affiliation: "Department of Statistics, Purdue University"
   - family-names: Brown
     given-names: Jennifer L.
-    affiliation: "Department of Psychological Sciences, Purdue University"
   - family-names: Sun
     given-names: Dayu
-    affiliation: "Department of Biostatistics and Health Data Science, Indiana University School of Medicine"
   - family-names: Xi
     given-names: Nan Miles
-    affiliation: "Eli Lilly and Company"
 preferred-citation:
   type: article
   status: preprint
